@@ -6,9 +6,6 @@
 <meta name="description" content="Join Mehta Is Back — free stock market education community on Telegram.">
 <title>MEHTA IS BACK | Official Community</title>
 
-<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"></noscript>
-
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 
@@ -26,7 +23,6 @@ body {
 
 .wrapper { width: 100%; max-width: 420px; }
 
-/* Top-heavy hero block with centered avatar sitting inside colored panel - different from diagonal-split and full-screen versions */
 .card {
   background: #1A120A;
   border: 1px solid rgba(185, 28, 28, 0.22);
@@ -37,22 +33,22 @@ body {
 
 .hero-panel {
   background: radial-gradient(circle at 50% 30%, #7C1D1D 0%, #3D0C0C 100%);
-  padding: 30px 20px 20px;
+  padding: 26px 20px 18px;
   text-align: center;
 }
 .avatar {
-  width: 84px; height: 84px;
+  width: 78px; height: 78px;
   border-radius: 50%;
   object-fit: cover;
   border: 3px solid #F59E0B;
   background: #2e1a08;
-  margin: 0 auto 12px;
+  margin: 0 auto 10px;
   display: block;
 }
-h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
-.subtitle { font-size: 12px; color: #f0c9a0; }
+h1 { font-size: 20px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
+.subtitle { font-size: 11.5px; color: #f0c9a0; }
 
-.body-pad { padding: 20px 22px 22px; }
+.body-pad { padding: 16px 22px 20px; }
 
 .badge {
   display: flex;
@@ -66,37 +62,35 @@ h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
   font-weight: 700;
   padding: 6px 10px;
   border-radius: 10px;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
-/* Inline-label stat strip - different structure from chips/boxes/timeline used before */
 .inline-stats {
   display: flex;
   justify-content: space-between;
-  font-size: 11.5px;
+  font-size: 11px;
   color: #d9c9b0;
-  margin-bottom: 18px;
-  padding-bottom: 14px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
   border-bottom: 1px dashed rgba(245, 158, 11, 0.2);
 }
-.inline-stats b { color: #F59E0B; display: block; font-size: 15px; }
+.inline-stats b { color: #F59E0B; display: block; font-size: 14px; }
 
-/* Two-column feature grid - different from single-column lists used before */
 .feature-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 8px;
+  margin-bottom: 16px;
 }
 .f-cell {
   background: rgba(245, 158, 11, 0.05);
   border: 1px solid rgba(245, 158, 11, 0.15);
   border-radius: 12px;
-  padding: 12px 10px;
+  padding: 10px 10px;
   text-align: left;
 }
-.f-cell i { color: #F59E0B; font-size: 14px; margin-bottom: 6px; display: block; }
-.f-cell span { font-size: 11px; color: #ece2d5; line-height: 1.35; display: block; }
+.f-cell .ic { font-size: 15px; margin-bottom: 5px; display: block; }
+.f-cell span.txt { font-size: 10.5px; color: #ece2d5; line-height: 1.35; display: block; }
 
 .cta-btn {
   position: relative;
@@ -105,7 +99,7 @@ h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
   justify-content: flex-start;
   gap: 14px;
   width: 100%;
-  padding: 16px 20px;
+  padding: 15px 18px;
   border-radius: 16px;
   background: linear-gradient(180deg, #17A3E8 0%, #0088CC 45%, #006BA3 100%);
   color: #ffffff;
@@ -113,15 +107,8 @@ h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
   letter-spacing: 0.2px;
   box-shadow: 0 16px 36px rgba(0, 136, 204, 0.5), inset 0 1px 0 rgba(255,255,255,0.35), inset 0 -2px 6px rgba(0,0,0,0.15);
   border: 1px solid rgba(255,255,255,0.15);
-  transition: transform 0.15s ease, filter 0.2s ease;
-  cursor: pointer;
   overflow: hidden;
-  min-height: 62px;
-  animation: cta-attention 1.4s ease-out 0.6s 2;
-}
-@keyframes cta-attention {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.035); }
+  min-height: 58px;
 }
 .cta-btn::before {
   content: "";
@@ -132,11 +119,10 @@ h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
   pointer-events: none;
 }
 .cta-btn:active { transform: scale(0.97); }
-.cta-btn:hover { filter: brightness(1.06); }
 
 .cta-icon-badge {
   position: relative;
-  width: 38px; height: 38px;
+  width: 36px; height: 36px;
   border-radius: 50%;
   background: rgba(255,255,255,0.16);
   border: 1px solid rgba(255,255,255,0.3);
@@ -144,16 +130,24 @@ h1 { font-size: 21px; font-weight: 900; color: #ffffff; margin-bottom: 4px; }
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
+  font-size: 17px;
 }
-.cta-icon-badge i { font-size: 17px; }
 
 .cta-text-wrap { position: relative; text-align: left; }
-.cta-text-wrap .main-txt { display: block; font-size: 14.5px; font-weight: 900; line-height: 1.25; }
-.cta-text-wrap .sub-txt { display: block; font-size: 10px; font-weight: 500; color: rgba(255,255,255,0.75); margin-top: 2px; }
+.cta-text-wrap .main-txt { display: block; font-size: 14px; font-weight: 900; line-height: 1.25; }
+.cta-text-wrap .sub-txt { display: block; font-size: 9.5px; font-weight: 500; color: rgba(255,255,255,0.75); margin-top: 2px; }
+
+.timer {
+  margin-top: 10px;
+  text-align: center;
+  color: #7a6a52;
+  font-size: 10px;
+}
+.timer b { color: #F59E0B; }
 
 .disclaimer {
-  margin-top: 16px;
-  font-size: 9.5px;
+  margin-top: 14px;
+  font-size: 9px;
   line-height: 1.6;
   color: #6b5638;
   text-align: center;
@@ -179,21 +173,20 @@ fbq('init', '1706783270379361');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1706783270379361&ev=PageView&noscript=1"
-/></noscript>
+src="https://www.facebook.com/tr?id=1706783270379361&ev=PageView&noscript=1"/></noscript>
 <!-- End Meta Pixel Code -->
 
 <div class="wrapper">
   <div class="card">
 
     <div class="hero-panel">
-      <img src="mehta.jpg" class="avatar" alt="Profile Image" width="84" height="84" decoding="async" fetchpriority="high">
+      <img src="mehta.jpg" class="avatar" alt="Profile Image" width="78" height="78" decoding="async" fetchpriority="high">
       <h1>MEHTA IS BACK</h1>
       <p class="subtitle">Stock Market &amp; Financial Educator</p>
     </div>
 
     <div class="body-pad">
-      <div class="badge"><i class="fas fa-shield-halved"></i> Verified Educational Community</div>
+      <div class="badge">✅ Verified Educational Community</div>
 
       <div class="inline-stats">
         <div><b>100%</b>Beginner</div>
@@ -202,19 +195,23 @@ src="https://www.facebook.com/tr?id=1706783270379361&ev=PageView&noscript=1"
       </div>
 
       <div class="feature-grid">
-        <div class="f-cell"><i class="fas fa-chart-line"></i><span>Daily market updates</span></div>
-        <div class="f-cell"><i class="fas fa-book-open"></i><span>Free education</span></div>
-        <div class="f-cell"><i class="fas fa-bullseye"></i><span>Beginner-friendly</span></div>
-        <div class="f-cell"><i class="fas fa-users"></i><span>Active community</span></div>
+        <div class="f-cell"><span class="ic">📈</span><span class="txt">Daily market updates</span></div>
+        <div class="f-cell"><span class="ic">📚</span><span class="txt">Free education</span></div>
+        <div class="f-cell"><span class="ic">🎯</span><span class="txt">Beginner-friendly</span></div>
+        <div class="f-cell"><span class="ic">👥</span><span class="txt">Active community</span></div>
       </div>
 
       <a class="cta-btn" id="telegramBtn" href="https://t.me/+OElFzehWUGRjYzg1" rel="noopener noreferrer">
-        <span class="cta-icon-badge"><i class="fab fa-telegram-plane"></i></span>
+        <span class="cta-icon-badge">✈️</span>
         <span class="cta-text-wrap">
           <span class="main-txt">Join Free Telegram Community</span>
           <span class="sub-txt">Instant access • 100% free</span>
         </span>
       </a>
+
+      <div class="timer">
+        Auto-redirecting in <span id="count">30</span>s...
+      </div>
 
       <div class="disclaimer">
         <strong>Disclaimer:</strong> This platform is for educational and informational purposes only. We do not provide any financial advice and do not guarantee any profits. Stock market investments carry risk — please do your own research before making any investment decisions.
@@ -225,18 +222,27 @@ src="https://www.facebook.com/tr?id=1706783270379361&ev=PageView&noscript=1"
 
 <script>
 (function() {
-  const telegramLink = "https://t.me/+OElFzehWUGRjYzg1";
-  const telegramBtn = document.getElementById("telegramBtn");
+  var telegramLink = "https://t.me/+OElFzehWUGRjYzg1";
+  var telegramBtn = document.getElementById("telegramBtn");
+  var counter = document.getElementById("count");
+  var time = 30;
 
-  telegramBtn.addEventListener("click", function(e) {
-    e.preventDefault();
+  telegramBtn.addEventListener("click", function() {
+    // No preventDefault, no setTimeout — navigation happens
+    // immediately via the href so in-app browsers don't block it.
     if (window.fbq) {
-      fbq('track', 'Subscribe', { content_name: 'Telegram Community', button_click: true }, { eventID: 'telegram_subscribe_' + Date.now() });
+      fbq('track', 'Subscribe', { content_name: 'Mehta Is Back Telegram Community', button_click: true }, { eventID: 'telegram_subscribe_' + Date.now() });
     }
-    setTimeout(() => {
-      window.location.href = telegramLink;
-    }, 50);
   });
+
+  var t = setInterval(function() {
+    time--;
+    counter.textContent = time;
+    if (time <= 0) {
+      clearInterval(t);
+      window.location.href = telegramLink;
+    }
+  }, 1000);
 })();
 </script>
 
